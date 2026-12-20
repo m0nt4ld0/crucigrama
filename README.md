@@ -77,4 +77,20 @@ Clic en el botón **Imprimir**
 
 Se abre la siguiente página, para la impresión. En el cuadro de selección de la derecha podemos alternar entre imprimirlo (con nuestra impresora instalada y configurada) o guardarlo como PDF.
 
+---
+
+## Desarrollo y pruebas
+
+```bash
+npm install
+npm run dev      # servidor de desarrollo
+npm run lint     # ESLint
+npm test         # Vitest + Testing Library
+npm run build    # build de producción con Vite
+```
+
+## Licencia
+
+MIT — ver [LICENSE](LICENSE).
+
 
