@@ -2,8 +2,10 @@
 # Mots Croisés
 
 ## **Index**
-- [Espagnol 🇪🇸](#mots-croisés-🇪🇸)
-- [Français](#-mots-croisés)
+- [Espagnol 🇪🇸](README.md)
+- [Français 🇫🇷](README.fr.md)
+- [English 🇬🇧](README.en.md)
+- [Deutsch 🇩🇪](README.de.md)
 
 ## **Mots Croisés 🇫🇷**
 - [Générer votre propre mot croisé](#générer-votre-propre-mot-croisé-💡)
