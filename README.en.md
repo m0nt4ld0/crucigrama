@@ -3,9 +3,10 @@
 ## **Index**
 - [Español 🇪🇸](README.md)
 - [Français 🇫🇷](README.fr.md)
-- [English 🇬🇧](#crossword-)
+- [English 🇬🇧](README.en.md)
+- [Deutsch 🇩🇪](README.de.md)
 
-## Crossword 🇬🇧
+## **Crossword 🇬🇧**
 - [Generate your own crossword 💡](#generate-your-own-crossword-)
 - [Generate your own crossword using a JSON](#generate-your-own-crossword-using-a-json)
 - [Print the crossword 🖨️](#print-the-crossword)
