@@ -4,7 +4,7 @@
 - [Español 🇪🇸](README.md)
 - [Français 🇫🇷](README.fr.md)
 - [English 🇬🇧](README.en.md)
-- [Deutsch 🇩🇪](#kreuzworträtsel-)
+- [Deutsch 🇩🇪](README.de.md)
 
 ## **Kreuzworträtsel 🇩🇪**
 - [Bastel dir dein eigenes Kreuzworträtsel](#bastel-dir-dein-eigenes-kreuzworträtsel-)
